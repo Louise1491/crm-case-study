@@ -20,7 +20,6 @@ export function Sidebar() {
         <p className="text-sm font-semibold leading-tight">
           CRE CRM
         </p>
-        <p className="text-xs text-muted-foreground">CRM</p>
       </div>
       <nav className="space-y-0.5">
         {NAV.map(({ href, label, icon: Icon }) => (

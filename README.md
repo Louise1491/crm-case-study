@@ -64,11 +64,6 @@ prisma/             Schema, migrations, seed script
 docs/               Documentation (being rewritten for public release)
 ```
 
-## Data Privacy
-
-Contact data is a sensitive company asset. Do not deploy to additional public
-infrastructure or share database credentials without team approval.
-
 ## Documentation
 
 Detailed architecture documentation and case studies are
