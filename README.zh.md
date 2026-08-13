@@ -2,7 +2,7 @@
 
 **5 秒版本**:为商业地产(CRE)经纪团队定制的垂直 CRM。人与物业双向关联,以获客转化为核心目标。独立完成设计与交付,以 MVP 形态完成公司交接。
 
-🖥️ [Live Demo](https://crm-portfolio-demo-delta.vercel.app) · 🎬 [演示视频](VIDEO_LINK_PLACEHOLDER) · [English](README.md)
+🖥️ [Live Demo](https://crm-portfolio-demo-delta.vercel.app) · 🎬 [演示视频](https://youtu.be/5svRt7fXKyM) · [English](README.md)
 
 ---
 

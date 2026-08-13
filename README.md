@@ -2,7 +2,7 @@
 
 **The 5-second version**: A vertical CRM for commercial real estate brokerage teams. People and properties as co-equal entities, built to convert more leads into deals. Designed and delivered solo; handed off as a working MVP.
 
-🖥️ [Live Demo](https://crm-portfolio-demo-delta.vercel.app) · 🎬 [Demo Video](VIDEO_LINK_PLACEHOLDER) · [中文版](README.zh.md)
+🖥️ [Live Demo](https://crm-portfolio-demo-delta.vercel.app) · 🎬 [Demo Video](https://youtu.be/5svRt7fXKyM) · [中文版](README.zh.md)
 
 ---
 
